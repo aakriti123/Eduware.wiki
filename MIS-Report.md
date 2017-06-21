@@ -1,4 +1,4 @@
-This report is important for keeping the records of information in the management. This system gives information to the management of the school about the information. 
+![activity](C:\Users\WSI\Desktop\eduware screen) this report is important for keeping the records of information in the management. This system gives information to the management of the school about the information. 
 
 ### Contents:
 1. Student profile
