@@ -27,6 +27,16 @@ Here we have information who have authority to use this system and can make the 
 * We can edit the information through that form.
 4. As all the procedure is finished we can click on back to go back .
 
+## Printing settings
+This is the settings of the format we print the bills of the student. We can edit the format of printing the bills of the student.
+1. We need to click on printing settings.
+2.We have a format saved here 
+* If we want to edit we have to click on edit and change the data as per the text head.
+* To delete that information we have to click delete.
+3.Then we have to click on save after the changes.
+ 
+ 
+
  
  
 
