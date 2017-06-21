@@ -42,7 +42,7 @@ These issues should be solved as soon as possible .
 1. Cancellation of the bill can be done by entering the bill no in the blank space.
 2. Then we can click on submit to cancel the bill.
  
-##Issue Bill Performa
+## Issue Bill Performa
 This is the type of bill that is issued in advance of the further coming months. These are the bills to show the students guardians the amount they have to pay for the coming months. 
 1. We need to enter the student's id or name to gain all the records for billing.
 2. Then we have to select the months whose fees has to be paid or bills has to be sent to the students in advance
@@ -52,7 +52,7 @@ This is the type of bill that is issued in advance of the further coming months.
 6.  At last the changes can be made for future prospects.
  
  
-##Financial Transaction
+## Financial Transaction
 In this we see the financial transaction of the particular students . the records are stored here for the future transaction to be showed. We need to show the financial records in case of any confusion on a certain account. 
 1. The transaction starts as we enter the student id or student name in the  blank space1 
 2. Then we have to click on the Go button .
