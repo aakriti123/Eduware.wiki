@@ -13,9 +13,41 @@ This report is important for keeping the records of information in the managemen
 10. Student List [Bus User]
  
 ## Students profile 
-This is the place where we store the information of the student. The student information should be clear and even confidencial. We store all the students personal information here.
+This is the place where we store the information of the student. The student information should be clear and even confidential. We store all the students personal information here.
 1. We need to click on drop down menu to select the student's name.
 2. Select the name of the student and click submit.
 3. Then we will be followed to the page where we will see the information of the student.
+4. Here you are seeing all the information of the student.
+ 
+## Student ledger 
+Student ledger is the place  where the names of the students are listed according to the format. 
+1. To go through the ledger we need to enter the student's name or id and click Go
+
+ ## Student list by No admission
+Here we can get the information of the student who have not done admission this year.  This will help us to know which students have done admission and who has not.
+
+## Student list By Grade /Section
+## Student list by Route
+In this place we can list the student by the route of transportation and even the grade  of the  student has to be included which helps us to calculate the amount of the bus fare of the student. We can even know the address of the student as per the route of the student they are living in.
+1. To know the  route of the student we need to select the address from the drop down list .
+2. Then we need to select the grade from the drop down menu under that.
+3. Then we will be followed to the page with list of the student of that certain grade and bus route.
+
+## Student List By Activity
+In the phase we can list the activity according to the activity of the student involved in 
+## Student List By Scholarship 
+Here we get the list of student who have got scholarship and what type of scholarship they have got. 
+## Bill Head Detail Report 
+ 
+## Admission Detail 
+Admission detail keeps all the information about the student’s admission procedure. This keeps information about the rate of the admission of every grade student. We can even view the details who have done admission and who are left to do.
+## Student List [bus user]
+Details of the student who uses the bus service is added here. We need to keep the information of the student who uses the bus and even the route of the bus. 
+We charge the money to the student as per the route of the bus. 
+ 
+ 
+
+
+
 
 
