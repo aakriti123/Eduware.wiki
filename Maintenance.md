@@ -49,9 +49,14 @@ We can gain transportation information from here. The information will be route 
 3.  we should fill the information according to the text head.
 
 ## Class Routine Setup
-## Scholarship Group Setup  
-
+## Scholarship Group Setup
+Here we set up the scholarship of the student given to the student. This division will help the user to find out which type scholarship is given and what amount is given to them.  
+1.  Clicking on the scholarship Group set up we can get the list of the scholarship.
+2. We can add new scholarship type clicking on the add new button.
+3. Editing of the information is also helpful to make the changes. 
+ 
 # Operator Maintenance  
+Maintenance of the operations  are even important. 
 ## Grade fees Setup  
 ## Grade Test Setup
 ## Teacher  
