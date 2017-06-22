@@ -1,4 +1,4 @@
-![activity](C:\Users\WSI\Desktop\eduware screen) this report is important for keeping the records of information in the management. This system gives information to the management of the school about the information. 
+ this report is important for keeping the records of information in the management. This system gives information to the management of the school about the information. 
 
 ### Contents:
 1. Student profile
@@ -41,6 +41,7 @@ In the phase we can list the activity according to the activity of the student i
 ## Student List By Scholarship 
 Here we get the list of student who have got scholarship and what amount of scholarship they have got. 
 1. We need to select the grade from the drop down menu of the dialogue box.
+![student Scholarship](http://github.com/Eduware/misscholarship2.png)
 2. Click submit .
 3. The list of student appears with the scholarship they are getting
 
