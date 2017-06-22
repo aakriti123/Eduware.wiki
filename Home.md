@@ -1,2 +1,6 @@
 Welcome to the Eduware wiki!
-![](Eduware/activity update .png)
+
+![activity](https://github.com/activityupdate.png)
+
+
+![](https://github.com/aakriti123/Eduware/activityupdate.png)
