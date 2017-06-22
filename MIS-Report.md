@@ -22,7 +22,8 @@ This is the place where we store the information of the student. The student inf
  
 ## Student ledger 
 Student ledger is the place  where the names of the students are listed according to the format. 
-1. To go through the ledger we need to enter the student's name or id and click Go
+1. To go through the ledger we need to enter the student's name or id 
+2. click Go
 
  ## Student list by No admission
 Here we can get the information of the student who have not done admission this year.  This will help us to know which students have done admission and who has not.
@@ -36,8 +37,15 @@ In this place we can list the student by the route of transportation and even th
 
 ## Student List By Activity
 In the phase we can list the activity according to the activity of the student involved in 
+
 ## Student List By Scholarship 
-Here we get the list of student who have got scholarship and what type of scholarship they have got. 
+Here we get the list of student who have got scholarship and what amount of scholarship they have got. 
+1. We need to select the grade from the drop down menu of the dialogue box.
+2. Click submit .
+3. The list of student appears with the scholarship they are getting
+
+
+
 ## Bill Head Detail Report 
  
 ## Admission Detail 
