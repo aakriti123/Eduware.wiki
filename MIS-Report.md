@@ -11,6 +11,7 @@
 8. Bill Head Detail Report
 9. Admission Detail
 10. Student List [Bus User]
+11. Existing Student
  
 ## Students profile 
 This is the place where we store the information of the student. The student information should be clear and even confidential. We store all the students personal information here.
@@ -41,9 +42,17 @@ Here we get the list of student who have got scholarship and what type of schola
  
 ## Admission Detail 
 Admission detail keeps all the information about the student’s admission procedure. This keeps information about the rate of the admission of every grade student. We can even view the details who have done admission and who are left to do.
+
 ## Student List [bus user]
 Details of the student who uses the bus service is added here. We need to keep the information of the student who uses the bus and even the route of the bus. 
 We charge the money to the student as per the route of the bus. 
+
+## Existing Student 
+Here is the list of the student who are studying in the organization. This list as a whole shows the list of student according to the grade of the student.
+1. we have to select the year from the drop sown list.
+2. Then we have to select the grade of the student that we need to find.
+3. Then click Submit
+ 
  
  
 
